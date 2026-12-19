@@ -11,10 +11,10 @@ const Footer = () => {
   };
 
   return (
-    <footer className="text-white py-8 px-[12vw] md:px-[7vw] lg:px-[20vw]">
+    <footer className="text-white py-10 px-[7vw] md:px-[7vw] lg:px-[14vw] border-t border-zinc-800/80 bg-[#09090b]">
       <div className="container mx-auto text-center">
         {/* Name / Logo */}
-        <h2 className="text-xl font-semibold text-purple-500">Hemang kanojiya</h2>
+        <h2 className="text-xl font-bold text-white tracking-wide">Hemang Kanojiya</h2>
 
         {/* Navigation Links - Responsive */}
         <nav className="flex flex-wrap justify-center space-x-4 sm:space-x-6 mt-4">
@@ -28,7 +28,7 @@ const Footer = () => {
             <button
               key={index}
               onClick={() => handleScroll(item.id)}
-              className="hover:text-purple-500 text-sm sm:text-base my-1"
+              className="text-zinc-400 hover:text-white text-sm sm:text-base my-1 transition-colors"
             >
               {item.name}
             </button>
@@ -38,28 +38,30 @@ const Footer = () => {
         {/* Social Media Icons - Responsive */}
         <div className="flex flex-wrap justify-center space-x-4 mt-6">
           {[
-            { icon: <FaFacebook />, link: "https://www.facebook.com/share/16h3XAzzwZ/" },
-            { icon: <FaTwitter />, link: "" },
-            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/hemang-k-a1a07a2a1/" },
-            { icon: <FaInstagram />, link: "https://www.instagram.com/hemangkanojiya?igsh=YmQyajRuNHc1OXA1" },
-            { icon: <FaYoutube />, link: "" },
-            
-          ].map((item, index) => (
-            <a
-              key={index}
-              href={item.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-xl hover:text-purple-500 transition-transform transform hover:scale-110"
-            >
-              {item.icon}
-            </a>
-          ))}
+            { icon: <FaFacebook />, link: "https://www.facebook.com/share/16h3XAzzwZ/", label: "Facebook" },
+            { icon: <FaTwitter />, link: "", label: "Twitter" },
+            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/hemang-k-a1a07a2a1/", label: "LinkedIn" },
+            { icon: <FaInstagram />, link: "https://www.instagram.com/hemangkanojiya?igsh=YmQyajRuNHc1OXA1", label: "Instagram" },
+            { icon: <FaYoutube />, link: "", label: "YouTube" },
+          ]
+            .filter((item) => item.link)
+            .map((item, index) => (
+              <a
+                key={index}
+                href={item.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={item.label}
+                className="text-xl text-zinc-400 hover:text-white transition-all transform hover:scale-110"
+              >
+                {item.icon}
+              </a>
+            ))}
         </div>
 
         {/* Copyright Text */}
         <p className="text-sm text-gray-400 mt-6">
-          © 2025 Hemang kanojiya. All rights reserved.
+          © 2026 Hemang Kanojiya. All rights reserved.
         </p>
       </div>
     </footer>

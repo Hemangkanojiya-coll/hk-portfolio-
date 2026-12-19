@@ -1,4 +1,4 @@
-  import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
@@ -38,27 +38,33 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 w-full z-50 transition duration-300 px-[7vw] md:px-[7vw] lg:px-[20vw] ${
-        isScrolled ? "bg-[#050414] bg-opacity-50 backdrop-blur-md shadow-md" : "bg-transparent"
+      className={`fixed top-0 w-full z-50 transition-all duration-300 px-[7vw] md:px-[7vw] lg:px-[14vw] ${
+        isScrolled
+          ? "bg-[#09090b]/85 backdrop-blur-xl shadow-lg border-b border-zinc-800"
+          : "bg-transparent"
       }`}
     >
       <div className="text-white py-5 flex justify-between items-center">
         {/* Logo */}
-        <div className="text-lg font-semibold cursor-pointer">
-          <span className="text-[#8245ec]">&lt;</span>
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          className="text-lg font-semibold cursor-pointer"
+        >
+          <span className="text-zinc-400">&lt;</span>
           <span className="text-white">Hemang</span>
-          <span className="text-[#8245ec]">/</span>
-          <span className="text-white">kanojiya</span>
-          <span className="text-[#8245ec]">&gt;</span>
-        </div>
+          <span className="text-zinc-400">/</span>
+          <span className="text-white">Kanojiya</span>
+          <span className="text-zinc-400">&gt;</span>
+        </button>
 
         {/* Desktop Menu */}
-        <ul className="hidden md:flex space-x-8 text-gray-300">
+        <ul className="hidden md:flex space-x-8 text-zinc-400">
           {menuItems.map((item) => (
             <li
               key={item.id}
-              className={`cursor-pointer hover:text-[#8245ec] ${
-                activeSection === item.id ? "text-[#8245ec]" : ""
+              className={`cursor-pointer hover:text-white transition-colors ${
+                activeSection === item.id ? "text-white font-semibold" : ""
               }`}
             >
               <button onClick={() => handleMenuItemClick(item.id)}>
@@ -74,7 +80,7 @@ const Navbar = () => {
             href="https://github.com/Hemangkanojiya-coll"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-300 hover:text-[#8245ec]"
+            className="text-zinc-400 hover:text-white transition-colors"
           >
             <FaGithub size={24} />
           </a>
@@ -82,7 +88,7 @@ const Navbar = () => {
             href="https://www.linkedin.com/in/hemang-k-a1a07a2a1/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-300 hover:text-[#8245ec]"
+            className="text-zinc-400 hover:text-white transition-colors"
           >
             <FaLinkedin size={24} />
           </a>
@@ -92,12 +98,12 @@ const Navbar = () => {
         <div className="md:hidden">
           {isOpen ? (
             <FiX
-              className="text-3xl text-[#8245ec] cursor-pointer"
+              className="text-3xl text-white cursor-pointer"
               onClick={() => setIsOpen(false)}
             />
           ) : (
             <FiMenu
-              className="text-3xl text-[#8245ec] cursor-pointer"
+              className="text-3xl text-white cursor-pointer"
               onClick={() => setIsOpen(true)}
             />
           )}
@@ -106,13 +112,13 @@ const Navbar = () => {
 
       {/* Mobile Menu Items */}
       {isOpen && (
-        <div className="absolute top-16 left-1/2 transform -translate-x-1/2 w-4/5 bg-[#050414] bg-opacity-50 backdrop-filter backdrop-blur-lg z-50 rounded-lg shadow-lg md:hidden">
-          <ul className="flex flex-col items-center space-y-4 py-4 text-gray-300">
+        <div className="absolute top-16 left-1/2 transform -translate-x-1/2 w-4/5 bg-[#111114]/95 backdrop-filter backdrop-blur-lg z-50 rounded-lg shadow-lg border border-zinc-800 md:hidden">
+          <ul className="flex flex-col items-center space-y-4 py-4 text-zinc-400">
             {menuItems.map((item) => (
               <li
                 key={item.id}
                 className={`cursor-pointer hover:text-white ${
-                  activeSection === item.id ? "text-[#8245ec]" : ""
+                  activeSection === item.id ? "text-white font-semibold" : ""
                 }`}
               >
                 <button onClick={() => handleMenuItemClick(item.id)}>
@@ -122,7 +128,7 @@ const Navbar = () => {
             ))}
             <div className="flex space-x-4">
               <a
-                href="https://github.com/codingmastr"
+                href="https://github.com/Hemangkanojiya-coll"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-white"

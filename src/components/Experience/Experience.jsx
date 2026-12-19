@@ -1,71 +1,57 @@
 import React from "react";
+import Reveal from "../Reveal";
 
 function Experience() {
   return (
-    <div
+    <section
       id="experience"
-      className="text-white py-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custom-2"
+      className="text-white py-24 px-[7vw] md:px-[7vw] lg:px-[14vw] font-sans bg-skills-gradient clip-path-custom-2"
     >
       {/* Section Heading */}
-      <div className="text-center mb-16">
-        <h2 className="text-4xl font-bold text-white">EXPERIENCE</h2>
-        <div className="w-32 h-1 bg-purple-500 mx-auto mt-4"></div>
-        <p className="text-gray-400 mt-4 text-lg font-semibold">
-          Internship and projects that shaped my development journey.
+      <Reveal className="text-center mb-14">
+        <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-wide">EXPERIENCE</h2>
+        <div className="w-24 h-1 bg-gradient-to-r from-white via-zinc-400 to-zinc-700 mx-auto mt-3 rounded-full"></div>
+        <p className="text-zinc-400 mt-4 text-base sm:text-lg max-w-2xl mx-auto">
+          Internship and projects that shaped my development and analytics journey
         </p>
-      </div>
+      </Reveal>
 
-      {/* Experience Details */}
-      <div className="bg-[#1f1f1f] rounded-xl p-6 shadow-md space-y-4">
-        <p className="text-lg font-semibold text-purple-400">
-          PHP Developer Intern — Rainstream Technology
-        </p>
+      {/* Experience Card */}
+      <Reveal delay={100} className="max-w-4xl mx-auto bg-[#111114]/90 backdrop-blur-md border border-zinc-800 border-l-4 border-l-white rounded-2xl p-6 sm:p-8 shadow-lg space-y-5">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 border-b border-zinc-800">
+          <div>
+            <h3 className="text-xl sm:text-2xl font-bold text-white">
+              PHP Developer Intern
+            </h3>
+            <p className="text-zinc-300 font-semibold mt-0.5">
+              Rainstream Technology
+            </p>
+          </div>
+          <span className="inline-block w-fit text-xs sm:text-sm font-medium text-zinc-200 bg-zinc-800/80 border border-zinc-700 px-3 py-1 rounded-full">
+            29 Sep 2025 – 15 Dec 2025
+          </span>
+        </div>
 
-        <p className="text-sm text-gray-400">
-          September 2024 – December 2024 (3 Months)
-        </p>
+        <ul className="space-y-3 text-zinc-300 text-sm sm:text-base leading-relaxed list-disc list-inside marker:text-zinc-400">
+          <li>
+            Worked on a large-scale <span className="text-white font-medium">Office Management System</span> (core PHP &amp; MySQL) and a <span className="text-white font-medium">Job Platform</span> (Laravel) during the internship.
+          </li>
+          <li>
+            Designed and implemented <span className="text-white font-medium">RESTful APIs</span>, prepared statements for database operations, CRUD modules, and role-based access control.
+          </li>
+          <li>
+            Collaborated with team members to debug issues, optimize queries, and improve application performance for production-level features.
+          </li>
+          <li>
+            Built <span className="text-white font-medium">FitFlex</span> (Flutter, Dart, Firebase, RapidAPI) and interactive <span className="text-white font-medium">Power BI</span> dashboards (<span className="text-white font-medium">Flight Delay Analysis</span> &amp; <span className="text-white font-medium">Zudio Retail Analytics</span>).
+          </li>
+        </ul>
 
-        <p>
-          I completed a three-month internship at{" "}
-          <span className="text-purple-400 font-semibold">
-            Rainstream Technology
-          </span>{" "}
-          as a PHP Developer Intern. During this internship, I worked on a
-          large-scale Office Management System and a Job Platform.
+        <p className="text-zinc-400 text-sm sm:text-base pt-2 border-t border-zinc-800/80">
+          Currently focused on <span className="text-white font-semibold">Data Analytics</span> — eager to contribute SQL, Power BI, Excel, and Python skills to turn real-world data into actionable insights.
         </p>
-
-        <p>
-          My responsibilities included developing backend modules using{" "}
-          <span className="text-purple-400 font-semibold">PHP</span> and{" "}
-          <span className="text-purple-400 font-semibold">MySQL</span>,
-          implementing CRUD operations, role-based access control, and assisting
-          in API integration. I also collaborated with team members to debug
-          issues and improve application performance.
-        </p>
-
-        <p>
-          In addition to my internship experience, I built a fitness mobile
-          application called{" "}
-          <span className="text-purple-400 font-semibold">FitFlex</span>. The app
-          includes features such as daily workouts, nutrition tracking, exercise
-          filtering, and progress reports. It was developed using Flutter and
-          Firebase.
-        </p>
-
-        <p>
-          I also created a personal portfolio website using{" "}
-          <span className="text-purple-400 font-semibold">React.js</span> to
-          showcase my projects, skills, and educational background. This project
-          helped me gain hands-on experience with components, props, hooks, and
-          responsive UI design.
-        </p>
-
-        <p>
-          I am eager to join a team where I can contribute to real-world
-          projects, continue learning, and grow as a professional developer.
-        </p>
-      </div>
-    </div>
+      </Reveal>
+    </section>
   );
 }
 

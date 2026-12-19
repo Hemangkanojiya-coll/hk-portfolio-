@@ -9,7 +9,11 @@ import tailwindcssLogo from './assets/tech_logo/tailwindcss.png';
 import nodejsLogo from './assets/tech_logo/nodejs.png';
 import expressjsLogo from './assets/tech_logo/express.png';
 import mysqlLogo from './assets/tech_logo/mysql.png';
+import postgreLogo from './assets/tech_logo/postgre.png';
 import mongodbLogo from './assets/tech_logo/mongodb.png';
+import powerbiLogo from './assets/tech_logo/powerbi.svg';
+import excelLogo from './assets/tech_logo/excel.svg';
+import databricksLogo from './assets/tech_logo/databricks.svg';
 import firebaseLogo from './assets/tech_logo/firebase.png';
 import cLogo from './assets/tech_logo/c.png';
 import cppLogo from './assets/tech_logo/cpp.png';
@@ -29,6 +33,8 @@ import csharpLogo from './assets/tech_logo/csharp.png';
 
 import appim from './assets/work_logo/fitflexapp.jpeg';
 import webim from './assets/work_logo/webaim.png';
+import flightDelayImg from './assets/work_logo/flight-delay-analysis.jpg';
+import zudioImg from './assets/work_logo/zudio-analytics.jpg';
 import laravel from './assets/tech_logo/laravel.webp';
 
 import scloogo from './assets/education_logo/salogo.jpeg';
@@ -36,51 +42,53 @@ import ssccslog from './assets/education_logo/ssccslog.png';
 
 export const SkillsInfo = [
   {
-    title: 'Frontend',
+    title: 'Data Analytics & BI',
     skills: [
-      { name: 'HTML', logo: htmlLogo },
-      { name: 'CSS', logo: cssLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'React JS', logo: reactjsLogo },
-      { name: 'Angular', logo: angularLogo },
-      { name: 'Tailwind CSS', logo: tailwindcssLogo }
+      { name: 'Power BI', logo: powerbiLogo },
+      { name: 'Excel', logo: excelLogo },
+      { name: 'Databricks', logo: databricksLogo },
+      { name: 'Python', logo: pythonLogo },
+      { name: 'MySQL', logo: mysqlLogo },
+      { name: 'PostgreSQL', logo: postgreLogo },
     ],
   },
   {
-    title: 'Backend',
+    title: 'Databases & Languages',
     skills: [
-      { name: 'Node JS', logo: nodejsLogo },
-      { name: 'Express JS', logo: expressjsLogo },
-      { name: 'MySQL', logo: mysqlLogo },
       { name: 'MongoDB', logo: mongodbLogo },
       { name: 'Firebase', logo: firebaseLogo },
-      { name: 'Laravel', logo: laravel },
-     
-    ],
-  },
-  {
-    title: 'Languages',
-    skills: [
+      { name: 'JavaScript', logo: javascriptLogo },
       { name: 'C', logo: cLogo },
       { name: 'C++', logo: cppLogo },
       { name: 'Java', logo: javaLogo },
-      { name: 'Python', logo: pythonLogo },
       { name: 'C-Sharp', logo: csharpLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'dart', logo: dartLogo},
+      { name: 'Dart', logo: dartLogo },
     ],
   },
   {
-    title: 'Tools',
+    title: 'Tools & Visualization',
     skills: [
       { name: 'Git', logo: gitLogo },
       { name: 'GitHub', logo: githubLogo },
       { name: 'VS Code', logo: vscodeLogo },
       { name: 'Postman', logo: postmanLogo },
-      { name: 'Android Studio', logo: asLogo},
-      { name: 'blender', logo: blenderLogo },
       { name: 'Figma', logo: figmaLogo },
-      { name: 'After effect', logo: afLogo }
+      { name: 'Blender', logo: blenderLogo },
+      { name: 'After Effects', logo: afLogo },
+    ],
+  },
+  {
+    title: 'Web Foundations',
+    skills: [
+      { name: 'HTML', logo: htmlLogo },
+      { name: 'CSS', logo: cssLogo },
+      { name: 'React JS', logo: reactjsLogo },
+      { name: 'Tailwind CSS', logo: tailwindcssLogo },
+      { name: 'Node JS', logo: nodejsLogo },
+      { name: 'Express JS', logo: expressjsLogo },
+      { name: 'Angular', logo: angularLogo },
+      { name: 'Laravel', logo: laravel },
+      { name: 'Android Studio', logo: asLogo },
     ],
   },
 ];
@@ -91,11 +99,11 @@ export const SkillsInfo = [
 export const education = [
   {
     id: 1,
-    school: "Shree Swaminarayan College",
-    degree: "B.Sc IT",
-    date: "2022 - 2025", 
+    school: "Shree Swaminarayan College of Computer Science (MKBU), Bhavnagar",
+    degree: "B.Sc. in Information Technology (B.Sc. I.T.)",
+    date: "2022 - May 2025", 
     grade: "7.0 CGPA", 
-    desc: "Studied core subjects in IT including web development, data structures, and networking.",
+    desc: "Focused on computer science fundamentals, databases, data structures, algorithms, operating systems, and networking.",
     img: ssccslog,
   },
   {
@@ -103,7 +111,7 @@ export const education = [
     school: "Somnath Uchchatar Madhyamik Shala", 
     degree: "HSC (Commerce)", 
     date: "2019 - 2021",
-    grade: "56.14", 
+    grade: "56.14%", 
     desc: "Focused on sports and physical education.", 
     img: scloogo,
   },
@@ -123,6 +131,24 @@ export const education = [
   export const projects = [
   {
     id: 1,
+    title: "Flight Delay Analysis",
+    description: "Interactive Power BI dashboard analyzing 921K+ flights, delay rates (73.2%), aircraft types, delay causes, routes, and airline performance.",
+    image: flightDelayImg,
+    tags: ["Power BI", "Data Analysis", "DAX", "Dashboard", "Visualization"],
+    github: "https://github.com/Hemangkanojiya-coll/flight-delay-analysis",
+    webapp: "",
+  },
+  {
+    id: 2,
+    title: "Zudio Power BI Analytics",
+    description: "End-to-end retail Power BI dashboard tracking ₹35.74L net sales across 927 stores, 41.3% gross margin, top cities, waterfall breakdown, and state-wise weekday heatmaps.",
+    image: zudioImg,
+    tags: ["Power BI", "Retail Analytics", "DAX", "Data Visualization", "Dashboard"],
+    github: "https://github.com/Hemangkanojiya-coll/Zudio-PowerBI-Analytics",
+    webapp: "",
+  },
+  {
+    id: 3,
     title: "FitFlex - Fitness App",
     description: "A fitness tracking mobile app that allows users to follow gym routines, plan meals, and track progress using Firebase and RapidAPI.",
     image: appim,
@@ -131,12 +157,12 @@ export const education = [
     webapp: "https://github.com/Hemangkanojiya-coll?tab=repositories",  
   },
   {
-    id: 2,
+    id: 4,
     title: "Portfolio Website",
     description: "A responsive portfolio website built using React and TailwindCSS to showcase my skills, education, and projects.",
     image: webim,
     tags: ["React", "TailwindCSS", "Vite", "JavaScript"],
-    github: "", 
+    github: "https://github.com/Hemangkanojiya-coll/hk-portfolio-", 
     webapp: "",     
   },
 ];
