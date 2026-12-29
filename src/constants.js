@@ -35,6 +35,8 @@ import appim from './assets/work_logo/fitflexapp.jpeg';
 import webim from './assets/work_logo/webaim.png';
 import flightDelayImg from './assets/work_logo/flight-delay-analysis.jpg';
 import zudioImg from './assets/work_logo/zudio-analytics.jpg';
+import gujaratAqiImg from './assets/work_logo/gujarat-aqi.png';
+import parikshaSathiImg from './assets/work_logo/parikshasathi.jpg';
 import laravel from './assets/tech_logo/laravel.webp';
 
 import scloogo from './assets/education_logo/salogo.jpeg';
@@ -131,6 +133,24 @@ export const education = [
   export const projects = [
   {
     id: 1,
+    title: "Gujarat Weather & Air Quality (AQI)",
+    description: "Executive Power BI dashboard analyzing weather and US AQI across 34 districts of Gujarat using Open-Meteo hourly IST data — tracking avg AQI (98.8), peak AQI (169), PM2.5, safe hours (58.3%), region trends, and top 10 cities.",
+    image: gujaratAqiImg,
+    tags: ["Power BI", "Open-Meteo API", "Data Analysis", "DAX", "Dashboard"],
+    github: "https://github.com/Hemangkanojiya-coll/weather-aqi-tracker",
+    webapp: "",
+  },
+  {
+    id: 2,
+    title: "ParikshaSathi",
+    description: "Bilingual (Gujarati & English) competitive exam prep platform for GPSC, GSSSB CCE, Talati, Police LRD/PSI, TET/TAT, and GSRTC featuring mock tests, PYQs, NCERT/GCERT tests, current affairs, and score calculator.",
+    image: parikshaSathiImg,
+    tags: ["Web App", "Bilingual UI", "Mock Tests", "EdTech", "Dashboard"],
+    github: "https://github.com/Hemangkanojiya-coll/pariksasathi",
+    webapp: "",
+  },
+  {
+    id: 3,
     title: "Flight Delay Analysis",
     description: "Interactive Power BI dashboard analyzing 921K+ flights, delay rates (73.2%), aircraft types, delay causes, routes, and airline performance.",
     image: flightDelayImg,
@@ -139,7 +159,7 @@ export const education = [
     webapp: "",
   },
   {
-    id: 2,
+    id: 4,
     title: "Zudio Power BI Analytics",
     description: "End-to-end retail Power BI dashboard tracking ₹35.74L net sales across 927 stores, 41.3% gross margin, top cities, waterfall breakdown, and state-wise weekday heatmaps.",
     image: zudioImg,
@@ -148,7 +168,7 @@ export const education = [
     webapp: "",
   },
   {
-    id: 3,
+    id: 5,
     title: "FitFlex - Fitness App",
     description: "A fitness tracking mobile app that allows users to follow gym routines, plan meals, and track progress using Firebase and RapidAPI.",
     image: appim,
@@ -157,7 +177,7 @@ export const education = [
     webapp: "https://github.com/Hemangkanojiya-coll?tab=repositories",  
   },
   {
-    id: 4,
+    id: 6,
     title: "Portfolio Website",
     description: "A responsive portfolio website built using React and TailwindCSS to showcase my skills, education, and projects.",
     image: webim,

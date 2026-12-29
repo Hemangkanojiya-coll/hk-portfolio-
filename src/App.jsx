@@ -11,7 +11,7 @@ import AnimatedBg from "./components/AnimatedBg/AnimatedBg";
 
 const App = () => {
   return (
-    <div className="bg-[#09090b] overflow-x-hidden relative min-h-screen">
+    <div className="bg-[#141414] overflow-x-hidden relative min-h-screen">
 
       <AnimatedBg />
 

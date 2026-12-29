@@ -11,10 +11,12 @@ const Footer = () => {
   };
 
   return (
-    <footer className="text-white py-10 px-[7vw] md:px-[7vw] lg:px-[14vw] border-t border-zinc-800/80 bg-[#09090b]">
+    <footer className="text-white py-10 px-[7vw] md:px-[7vw] lg:px-[14vw] border-t border-[#2a2a2a] bg-[#111111]">
       <div className="container mx-auto text-center">
         {/* Name / Logo */}
-        <h2 className="text-xl font-bold text-white tracking-wide">Hemang Kanojiya</h2>
+        <h2 className="text-xl font-bold tracking-wide">
+          <span className="text-[#a8ff35]">✳</span> Hemang Kanojiya
+        </h2>
 
         {/* Navigation Links - Responsive */}
         <nav className="flex flex-wrap justify-center space-x-4 sm:space-x-6 mt-4">
@@ -28,7 +30,7 @@ const Footer = () => {
             <button
               key={index}
               onClick={() => handleScroll(item.id)}
-              className="text-zinc-400 hover:text-white text-sm sm:text-base my-1 transition-colors"
+              className="text-neutral-400 hover:text-[#a8ff35] text-sm sm:text-base my-1 transition-colors"
             >
               {item.name}
             </button>
@@ -52,7 +54,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={item.label}
-                className="text-xl text-zinc-400 hover:text-white transition-all transform hover:scale-110"
+                className="text-xl text-neutral-400 hover:text-[#a8ff35] transition-all transform hover:scale-110"
               >
                 {item.icon}
               </a>

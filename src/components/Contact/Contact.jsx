@@ -62,15 +62,19 @@ const Contact = () => {
 
       {/* Section Title */}
       <Reveal className="text-center mb-14">
-        <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-wide">CONTACT</h2>
-        <div className="w-24 h-1 bg-gradient-to-r from-white via-zinc-400 to-zinc-700 mx-auto mt-3 rounded-full"></div>
-        <p className="text-zinc-400 mt-4 text-base sm:text-lg max-w-2xl mx-auto">
+        <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#a8ff35] mb-2">
+          ✳ Contact Now
+        </p>
+        <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          GET IN TOUCH <span className="font-editorial font-semibold text-[#a8ff35]">Today</span>
+        </h2>
+        <p className="text-neutral-400 mt-4 text-base sm:text-lg max-w-2xl mx-auto">
           I’d love to hear from you—reach out for any opportunities or questions!
         </p>
       </Reveal>
 
       {/* Contact Form */}
-      <Reveal delay={100} className="w-full max-w-md bg-[#111114] p-6 sm:p-8 rounded-2xl shadow-lg border border-zinc-800">
+      <Reveal delay={100} className="w-full max-w-md bg-[#1d1d1d]/95 p-6 sm:p-8 rounded-xl shadow-lg border border-[#2e2e2e]">
         <h3 className="text-xl font-semibold text-white text-center">
           Connect With Me <span className="ml-1">🚀</span>
         </h3>
@@ -81,35 +85,35 @@ const Contact = () => {
             name="user_email"
             placeholder="Your Email"
             required
-            className="w-full p-3 rounded-xl bg-[#18181b] text-white border border-zinc-700 focus:outline-none focus:border-white placeholder:text-zinc-500"
+            className="w-full p-3 rounded-md bg-[#252525] text-white border border-[#343434] focus:outline-none focus:border-[#a8ff35] placeholder:text-neutral-500"
           />
           <input
             type="text"
             name="user_name"
             placeholder="Your Name"
             required
-            className="w-full p-3 rounded-xl bg-[#18181b] text-white border border-zinc-700 focus:outline-none focus:border-white placeholder:text-zinc-500"
+            className="w-full p-3 rounded-md bg-[#252525] text-white border border-[#343434] focus:outline-none focus:border-[#a8ff35] placeholder:text-neutral-500"
           />
           <input
             type="text"
             name="subject"
             placeholder="Subject"
             required
-            className="w-full p-3 rounded-xl bg-[#18181b] text-white border border-zinc-700 focus:outline-none focus:border-white placeholder:text-zinc-500"
+            className="w-full p-3 rounded-md bg-[#252525] text-white border border-[#343434] focus:outline-none focus:border-[#a8ff35] placeholder:text-neutral-500"
           />
           <textarea
             name="message"
             placeholder="Message"
             rows="4"
             required
-            className="w-full p-3 rounded-xl bg-[#18181b] text-white border border-zinc-700 focus:outline-none focus:border-white placeholder:text-zinc-500"
+            className="w-full p-3 rounded-md bg-[#252525] text-white border border-[#343434] focus:outline-none focus:border-[#a8ff35] placeholder:text-neutral-500"
           />
           
           {/* Send Button */}
           <button
             type="submit"
             disabled={isSending}
-            className="w-full bg-white text-zinc-950 hover:bg-zinc-200 py-3 font-bold rounded-xl transition disabled:opacity-50 disabled:cursor-not-allowed"
+            className="w-full bg-[#a8ff35] text-[#0e0e0e] hover:bg-[#bcff61] py-3 font-extrabold uppercase tracking-wider rounded-md transition disabled:opacity-50 disabled:cursor-not-allowed"
           >
             {isSending ? "Sending..." : "Send"}
           </button>

@@ -79,8 +79,8 @@ const AnimatedBg = () => {
             ctx.lineTo(q.x, q.y);
             ctx.strokeStyle =
               p.accent || q.accent
-                ? `rgba(124, 104, 255, ${alpha * 1.3})`
-                : `rgba(228, 228, 231, ${alpha})`;
+                ? `rgba(168, 255, 53, ${alpha * 1.4})`
+                : `rgba(255, 255, 255, ${alpha * 0.55})`;
             ctx.lineWidth = 0.8;
             ctx.stroke();
           }
@@ -95,7 +95,7 @@ const AnimatedBg = () => {
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(mouse.x, mouse.y);
-          ctx.strokeStyle = `rgba(124, 104, 255, ${alpha})`;
+          ctx.strokeStyle = `rgba(168, 255, 53, ${alpha})`;
           ctx.lineWidth = 1;
           ctx.stroke();
         }
@@ -104,8 +104,8 @@ const AnimatedBg = () => {
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fillStyle = p.accent
-          ? "rgba(138, 120, 255, 0.85)"
-          : "rgba(244, 244, 245, 0.55)";
+          ? "rgba(168, 255, 53, 0.9)"
+          : "rgba(255, 255, 255, 0.45)";
         ctx.fill();
       }
     };

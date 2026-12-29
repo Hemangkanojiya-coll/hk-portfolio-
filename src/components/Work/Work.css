@@ -1,7 +1,7 @@
 .view-code-btn {
-  --btn-bg: #644dff;
-  --btn-border: #4836bb;
-  --btn-glow: #654dff63;
+  --btn-bg: #a8ff35;
+  --btn-border: #6fa81c;
+  --btn-glow: rgba(168, 255, 53, 0.28);
   cursor: pointer;
   width: 100%;
   max-width: 210px;
@@ -11,27 +11,27 @@
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 800;
   letter-spacing: 2px;
-  color: #fff;
+  color: #0e0e0e;
   background: var(--btn-bg);
   border: 2px solid var(--btn-border);
-  border-radius: 0.75rem;
-  box-shadow: 0 8px 0 var(--btn-border);
+  border-radius: 0.65rem;
+  box-shadow: 0 7px 0 var(--btn-border);
   transform: skew(-10deg);
   transition: all 0.1s ease;
-  filter: drop-shadow(0 12px 18px var(--btn-glow));
+  filter: drop-shadow(0 10px 16px var(--btn-glow));
   text-transform: uppercase;
   text-decoration: none;
 }
 
 .view-code-btn:hover {
-  filter: drop-shadow(0 15px 22px var(--btn-glow)) brightness(1.06);
+  filter: drop-shadow(0 14px 20px var(--btn-glow)) brightness(1.05);
 }
 
 .view-code-btn:active {
   letter-spacing: 0px;
-  transform: skew(-10deg) translateY(8px);
+  transform: skew(-10deg) translateY(7px);
   box-shadow: 0 0 0 var(--btn-glow);
 }

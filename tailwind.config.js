@@ -18,7 +18,7 @@ export default {
         blob: 'blob 10s infinite',
       },
       backgroundImage: {
-        'skills-gradient': 'linear-gradient(38.73deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0) 50%), linear-gradient(141.27deg, rgba(161, 161, 170, 0) 50%, rgba(255, 255, 255, 0.03) 100%)',
+        'skills-gradient': 'linear-gradient(38.73deg, rgba(168, 255, 53, 0.05) 0%, rgba(168, 255, 53, 0) 50%), linear-gradient(141.27deg, rgba(168, 255, 53, 0) 50%, rgba(255, 255, 255, 0.03) 100%)',
       },
     },
   },
